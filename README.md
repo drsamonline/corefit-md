@@ -1,5 +1,11 @@
 # CoreFit MD
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="corefit-md — CoreFit MD — a five-minute video-guided morning core routine. Clip-accurate playback (every set opens at 0:30), six-week progression, streaks, trilingual UI. Static, offline-first, no backend." width="100%">
+</p>
+<!-- visual:end -->
+
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 
 <p>
